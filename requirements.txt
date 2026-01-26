@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pymongo
+python-dotenv
+requests
+pydantic
+pypdf
+python-multipart
