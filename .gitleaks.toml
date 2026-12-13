@@ -1,0 +1,8 @@
+[extend]
+useDefault = true
+
+[[rules]]
+id = "mongodb-uri-with-credentials"
+description = "MongoDB connection string containing a username and password"
+regex = '''(?i)\bmongodb(?:\+srv)?://[^\s@:/]+:[^\s@/]+@[^\s'"<>]+'''
+keywords = ["mongodb://", "mongodb+srv://"]
