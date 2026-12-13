@@ -22,7 +22,7 @@ dependencies = [
 [dependency-groups]
 dev = [
     "mongomock>=4.3,<5",
-    "mypy>=1.15,<2",
+    "mypy>=1.15,<3",
     "openapi-spec-validator>=0.7.2,<1",
     "pytest>=8.3,<10",
     "pytest-cov>=6,<8",
